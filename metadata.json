@@ -1,0 +1,9 @@
+
+{
+  "name": "房价预测智能分析系统",
+  "description": "一个功能齐全且美观的房价预测系统，包含数据准备、模型配置、结果分析、帮助文档及系统设置功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
